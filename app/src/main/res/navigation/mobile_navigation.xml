@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.healthtool.carecompanionz.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.healthtool.carecompanionz.ui.gallery.GalleryFragment"
+        android:label="@string/menu_gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.healthtool.carecompanionz.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_slideshow" />
+
+    <fragment
+        android:id="@+id/nav_bmi"
+        android:name="com.healthtool.carecompanionz.ui.bmi.BMICalculatorFragment"
+        android:label="@string/menu_bmi"
+        tools:layout="@layout/fragment_bmi_calculator" />
+
+    <fragment
+        android:id="@+id/nav_water_tracker"
+        android:name="com.healthtool.carecompanionz.ui.water.WaterTrackerFragment"
+        android:label="@string/menu_water_tracker"
+        tools:layout="@layout/fragment_water_tracker" />
+
+    <fragment
+        android:id="@+id/nav_weight_tracker"
+        android:name="com.healthtool.carecompanionz.ui.weight.WeightTrackerFragment"
+        android:label="@string/menu_weight_tracker"
+        tools:layout="@layout/fragment_weight_tracker" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.healthtool.carecompanionz.ui.profile.ProfileFragment"
+        android:label="@string/menu_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.healthtool.carecompanionz.ui.settings.SettingsFragment"
+        android:label="@string/menu_settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>
